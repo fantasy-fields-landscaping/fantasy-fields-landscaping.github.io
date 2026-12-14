@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fantasy Fields Landscaping - Closed</title>
+  <style>
+    body {
+      background: #fcefdc;
+      font-family: Georgia, serif;
+      max-width: 700px;
+      margin: 6vh auto;
+      padding: 0 1.5rem;
+      text-align: center;
+      color: #2b2b2b;
+      line-height: 1.7;
+    }
+    img { max-width: 260px; width: 70%; height: auto; }
+    h1 {
+      color: #1c3a2a;
+      font-size: 2.6rem;
+      line-height: 1.2;
+      margin: 1rem 0;
+    }
+    h1 span { color: #9b2d20; }
+    p { font-size: 1.2rem; }
+    .sign { font-style: italic; margin-top: 2rem; }
+  </style>
+</head>
+<body>
+  <img src="logo.png" alt="Fantasy Fields logo: a maple tree growing from a knight's helmet">
+  <h1>Fantasy Fields Landscaping is <span>closed for the foreseeable future.</span></h1>
+  <p>Thank you to everyone who supported me along this journey.</p>
+  <p>I am attending post-secondary and won't be taking any jobs.</p>
+  <p class="sign">Thank you,<br>Adrian</p>
+</body>
+</html>
